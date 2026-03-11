@@ -1,0 +1,20 @@
+Overall Acc: 0.486118736739019 | Question Number: 1091
+Overall F1-score: 0.49282714946133743 | Question Number: 1091
+-----------------------
+Single-page | Accuracy: 0.6121481572013672 | Question Number: 485
+Cross-page | Accuracy: 0.43828412854835613 | Question Number: 369
+Unanswerable | Accuracy: 0.3062985332182916 | Question Number: 244
+-----------------------
+Evidence Sources: Chart | Accuracy: 0.4126764621146644 | Question Number: 178
+Evidence Sources: Table | Accuracy: 0.5759241332062432 | Question Number: 218
+Evidence Sources: Pure-text (Plain-text) | Accuracy: 0.5225215342752629 | Question Number: 298
+Evidence Sources: Generalized-text (Layout) | Accuracy: 0.5516821328860246 | Question Number: 119
+Evidence Sources: Figure | Accuracy: 0.5067499645487403 | Question Number: 293
+-----------------------
+Document Type: Research report / Introduction | Accuracy: 0.45922188008557935 | Question Number: 293
+Document Type: Tutorial/Workshop | Accuracy: 0.5652249029513182 | Question Number: 139
+Document Type: Academic paper | Accuracy: 0.4164110759692426 | Question Number: 204
+Document Type: Guidebook | Accuracy: 0.4821636376444069 | Question Number: 156
+Document Type: Brochure | Accuracy: 0.4223996544661306 | Question Number: 101
+Document Type: Administration/Industry file | Accuracy: 0.569818235941285 | Question Number: 81
+Document Type: Financial report | Accuracy: 0.5833695745673967 | Question Number: 117
